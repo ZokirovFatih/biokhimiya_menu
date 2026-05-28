@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Биохимия Тесты</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+
+  body {
+    min-height: 100vh;
+    background: #0c0d12;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Inter', sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .card {
+    width: min(360px, 92vw);
+    background: #111318;
+    border-radius: 20px;
+    border: 1px solid #1f2130;
+    padding: 2.5rem 2rem 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .glow-top {
+    position: absolute;
+    top: -80px; left: 50%;
+    transform: translateX(-50%);
+    width: 260px; height: 160px;
+    background: radial-gradient(ellipse, rgba(56,189,248,0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .header {
+    text-align: center;
+    position: relative;
+    z-index: 1;
+  }
+
+  .icon-wrap {
+    width: 52px; height: 52px;
+    border-radius: 14px;
+    background: #161b27;
+    border: 1px solid #1e2d40;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+    animation: float 3s ease-in-out infinite;
+  }
+  @keyframes float {
+    0%,100% { transform: translateY(0); }
+    50%      { transform: translateY(-5px); }
+  }
+
+  .icon-wrap svg {
+    width: 26px; height: 26px;
+    stroke: #38bdf8; stroke-width: 1.5; fill: none;
+  }
+
+  .title {
+    font-size: 19px; font-weight: 600;
+    color: #f1f5f9; letter-spacing: 0.3px;
+    margin-bottom: 5px;
+  }
+  .subtitle {
+    font-size: 12px; color: #475569;
+    letter-spacing: 0.5px;
+  }
+
+  .divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #1e2d40, transparent);
+  }
+
+  .btn-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .menu-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 18px 12px;
+    background: #161b27;
+    border: 1px solid #1e2d40;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    text-decoration: none;
+  }
+  .menu-btn::after {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(circle at center, rgba(56,189,248,0.07), transparent 70%);
+    opacity: 0;
+    transition: opacity 0.3s;
+    border-radius: 12px;
+  }
+  .menu-btn:hover {
+    border-color: #1e3a4a;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 24px rgba(0,0,0,0.4);
+  }
+  .menu-btn:hover::after { opacity: 1; }
+  .menu-btn:active { transform: translateY(0) scale(0.97); }
+
+  .btn-icon {
+    width: 38px; height: 38px;
+    border-radius: 9px;
+    background: #0f1929;
+    border: 1px solid #1e3a4a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: border-color 0.25s;
+  }
+  .menu-btn:hover .btn-icon { border-color: #38bdf8; }
+  .btn-icon span {
+    font-size: 13px; font-weight: 600;
+    color: #38bdf8;
+  }
+  .btn-name {
+    font-size: 14px; font-weight: 500;
+    color: #cbd5e1;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="glow-top"></div>
+
+  <div class="header">
+    <div class="icon-wrap">
+      <svg viewBox="0 0 24 24">
+        <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+        <path d="M2 17l10 5 10-5"/>
+        <path d="M2 12l10 5 10-5"/>
+      </svg>
+    </div>
+    <div class="title">Биохимия Тесты</div>
+    <div class="subtitle">Выберите тест для прохождения</div>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="btn-grid">
+    <a class="menu-btn" href="https://zokirovfatih.github.io/Bio-himiya-test/" target="_blank">
+      <div class="btn-icon"><span>01</span></div>
+      <span class="btn-name">Тест 1</span>
+    </a>
+    <a class="menu-btn" href="https://zokirovfatih.github.io/gulsevar-exam-3/" target="_blank">
+      <div class="btn-icon"><span>02</span></div>
+      <span class="btn-name">Тест 2</span>
+    </a>
+    <a class="menu-btn" href="https://zokirovfatih.github.io/Exam-test/" target="_blank">
+      <div class="btn-icon"><span>03</span></div>
+      <span class="btn-name">Тест 3</span>
+    </a>
+    <a class="menu-btn" href="https://zokirovfatih.github.io/gulsevar-exam2/" target="_blank">
+      <div class="btn-icon"><span>04</span></div>
+      <span class="btn-name">Тест 4</span>
+    </a>
+  </div>
+</div>
+
+</body>
+</html>
